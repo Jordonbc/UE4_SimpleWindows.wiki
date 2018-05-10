@@ -29,4 +29,4 @@ Dragging out the "advanced message" allows you to set the title, window size, sc
 
 To add text you use the "Add Text" function from the Window manager pin, give it some text, drag out the font pin, give it a font and size then hit "Play Level"
 
-![](https://cdn.pbrd.co/images/HkAciUB.png)
+![](https://cdn.pbrd.co/images/HkAgkOw.png)
