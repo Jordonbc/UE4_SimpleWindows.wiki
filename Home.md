@@ -1,19 +1,20 @@
 Welcome to the UE4_SimpleWindows wiki!
 
-# How to use Simple
+***
 
-## Simple Windows setup
-### Folder structure
+
+# Simple Windows setup
+## Folder structure
 Move the Simple Windows (SimpleMessages) plugin folder inside the plugins folder _**in the project directory**_. If the folder does not exist then create it.
 
 ![](https://cdn.pbrd.co/images/HkA0db0.png)
 
-### Enabling Functionality
+## Enabling Functionality
 Enable the simple windows in the plugin menu
 
 ![](https://cdn.pbrd.co/images/HkA5rQi.png)
 
-## Your first window
+# Your first window
 
 Open your player blueprints and add the simple windows component
 
