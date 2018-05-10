@@ -17,5 +17,6 @@ Open your player blueprints and add the simple windows component
 ![](https://cdn.pbrd.co/images/HkA4FDv.png)
 
 ## Step 4
-Drag out the simple windows component and search for "Display new Window"
+Drag out the simple windows component and search for "Display new Window".
+
 ![](https://cdn.pbrd.co/images/HkA6wCz.png)
