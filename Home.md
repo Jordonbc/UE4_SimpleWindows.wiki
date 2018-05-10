@@ -1,5 +1,8 @@
 Welcome to the UE4_SimpleWindows wiki!
 
+
+***
+NOTE: THIS WIKI IS FOR VERSION 3.0 BETA
 ***
 
 
