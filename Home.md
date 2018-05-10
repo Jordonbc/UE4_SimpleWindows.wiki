@@ -10,7 +10,7 @@ If you don't have it, you can get it here: [https://github.com/Jordonbc/UE4_Simp
 
 # Simple Windows setup
 ## Folder structure
-Move the Simple Windows (SimpleMessages) plugin folder inside the plugins folder _**in the project directory**_. If the folder does not exist then create it.
+Move the Simple Windows (SimpleMessages) plugin folder inside the plugins folder _**in the project directory**_. If the folder does not exist then create it. (this step requires restart of the editor if already open)
 
 ![](https://cdn.pbrd.co/images/HkA0db0.png)
 
