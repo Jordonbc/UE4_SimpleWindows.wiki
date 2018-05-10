@@ -4,7 +4,7 @@ Welcome to the UE4_SimpleWindows wiki!
 ***
 **NOTE: THIS WIKI IS FOR VERSION 3.0 BETA**
 
-If you don't have it, you can get it here: 
+If you don't have it, you can get it here: [https://github.com/Jordonbc/UE4_SimpleWindows/archive/3.0-Beta.zip](https://github.com/Jordonbc/UE4_SimpleWindows/archive/3.0-Beta.zip)
 ***
 
 
