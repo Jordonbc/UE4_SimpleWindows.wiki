@@ -7,5 +7,8 @@ Move the Simple Windows (SimpleMessages) plugin folder inside the plugins folder
 
 ![](https://cdn.pbrd.co/images/HkA0db0.png)
 ## Step 2
-
+Enable the simple windows in the plugin menu
+![](https://cdn.pbrd.co/images/HkA5rQi.png)
 ## Step 3
+Open your player blueprints and add the simple windows component
+![](https://cdn.pbrd.co/images/HkA4FDv.png)
